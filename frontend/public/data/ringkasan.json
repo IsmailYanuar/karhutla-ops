@@ -1,50 +1,50 @@
 {
-  "text": "Dalam 7 hari terakhir terdeteksi 5.754 titik panas di Indonesia, naik 32% dibanding 7 hari sebelumnya, 151 di antaranya berkepercayaan tinggi. Terbanyak di Papua Selatan (3.330), Sulawesi Tenggara (567), Kalimantan Timur (453). Kenaikan terbesar terjadi di Papua Selatan (+2.404 titik).",
+  "text": "Dalam 7 hari terakhir terdeteksi 6.042 titik panas di Indonesia, naik 39% dibanding 7 hari sebelumnya, 151 di antaranya berkepercayaan tinggi. Terbanyak di Papua Selatan (3.498), Sulawesi Tenggara (591), Kalimantan Timur (474). Kenaikan terbesar terjadi di Papua Selatan (+2.572 titik).",
   "model": null,
   "ai": false,
   "facts": {
     "jumlahHari": 7,
     "periode": "2026-11-22 s.d. 2026-11-28",
-    "totalTitik": 5754,
+    "totalTitik": 6042,
     "kepercayaanTinggi": 151,
-    "perubahanPeriodeSebelumnyaPersen": 32,
-    "perubahanTahunLaluPersen": 754,
+    "perubahanPeriodeSebelumnyaPersen": 39,
+    "perubahanTahunLaluPersen": 796,
     "terbanyak": [
       {
         "provinsi": "Papua Selatan",
-        "titik": 3330
+        "titik": 3498
       },
       {
         "provinsi": "Sulawesi Tenggara",
-        "titik": 567
+        "titik": 591
       },
       {
         "provinsi": "Kalimantan Timur",
-        "titik": 453
+        "titik": 474
       }
     ],
     "terpadat": [
       {
         "provinsi": "Papua Selatan",
-        "per1000km2": 28.3
+        "per1000km2": 29.7
       },
       {
         "provinsi": "Sulawesi Tenggara",
-        "per1000km2": 15.7
+        "per1000km2": 16.4
       },
       {
-        "provinsi": "Maluku",
-        "per1000km2": 4.6
+        "provinsi": "Maluku Utara",
+        "per1000km2": 5.1
       }
     ],
     "kenaikanTerbesar": [
       {
         "provinsi": "Papua Selatan",
-        "tambahanTitik": 2404
+        "tambahanTitik": 2572
       },
       {
         "provinsi": "Sulawesi Tenggara",
-        "tambahanTitik": 160
+        "tambahanTitik": 184
       },
       {
         "provinsi": "Kalimantan Barat",
@@ -208,5 +208,5 @@
   },
   "provinsiModel": null,
   "provinsiSampai": "2026-11-27",
-  "generatedAt": "2026-11-28T17:34:59.036Z"
+  "generatedAt": "2026-11-28T23:44:11.499Z"
 }
