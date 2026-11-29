@@ -1,36 +1,36 @@
 {
-  "text": "Dalam 7 hari terakhir terdeteksi 5.818 titik panas di Indonesia, naik 34% dibanding 7 hari sebelumnya, 150 di antaranya berkepercayaan tinggi. Terbanyak di Papua Selatan (3.750), Sulawesi Tenggara (511), Kalimantan Timur (297). Kenaikan terbesar terjadi di Papua Selatan (+2.734 titik).",
+  "text": "Dalam 7 hari terakhir terdeteksi 5.940 titik panas di Indonesia, naik 37% dibanding 7 hari sebelumnya, 152 di antaranya berkepercayaan tinggi. Terbanyak di Papua Selatan (3.786), Sulawesi Tenggara (547), Kalimantan Timur (329). Kenaikan terbesar terjadi di Papua Selatan (+2.770 titik).",
   "model": null,
   "ai": false,
   "facts": {
     "jumlahHari": 7,
     "periode": "2026-11-23 s.d. 2026-11-29",
-    "totalTitik": 5818,
-    "kepercayaanTinggi": 150,
-    "perubahanPeriodeSebelumnyaPersen": 34,
-    "perubahanTahunLaluPersen": 695,
+    "totalTitik": 5940,
+    "kepercayaanTinggi": 152,
+    "perubahanPeriodeSebelumnyaPersen": 37,
+    "perubahanTahunLaluPersen": 711,
     "terbanyak": [
       {
         "provinsi": "Papua Selatan",
-        "titik": 3750
+        "titik": 3786
       },
       {
         "provinsi": "Sulawesi Tenggara",
-        "titik": 511
+        "titik": 547
       },
       {
         "provinsi": "Kalimantan Timur",
-        "titik": 297
+        "titik": 329
       }
     ],
     "terpadat": [
       {
         "provinsi": "Papua Selatan",
-        "per1000km2": 31.8
+        "per1000km2": 32.1
       },
       {
         "provinsi": "Sulawesi Tenggara",
-        "per1000km2": 14.1
+        "per1000km2": 15.1
       },
       {
         "provinsi": "Maluku Utara",
@@ -40,11 +40,11 @@
     "kenaikanTerbesar": [
       {
         "provinsi": "Papua Selatan",
-        "tambahanTitik": 2734
+        "tambahanTitik": 2770
       },
       {
         "provinsi": "Sulawesi Tenggara",
-        "tambahanTitik": 95
+        "tambahanTitik": 131
       },
       {
         "provinsi": "Maluku Utara",
@@ -208,5 +208,5 @@
   },
   "provinsiModel": null,
   "provinsiSampai": "2026-11-28",
-  "generatedAt": "2026-11-29T07:27:46.101Z"
+  "generatedAt": "2026-11-29T17:52:22.510Z"
 }
