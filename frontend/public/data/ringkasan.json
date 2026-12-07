@@ -1,212 +1,212 @@
 {
-  "text": "Dalam 6 hari terakhir terdeteksi 2.769 titik panas di Indonesia, turun 45% dibanding 6 hari sebelumnya, 44 di antaranya berkepercayaan tinggi. Terbanyak di Papua Selatan (1.142), Kalimantan Timur (295), Sulawesi Tenggara (175). Kenaikan terbesar terjadi di Sumatera Selatan (+91 titik).",
-  "model": null,
-  "ai": false,
+  "text": "Pada periode 1 Desember 2026 sampai 7 Desember 2026 (7 hari), terdeteksi 3.264 titik panas di Indonesia, yang menunjukkan angka turun 43% dibanding periode sebelumnya. Dari total tersebut, sebanyak 49 titik panas tercatat memiliki tingkat kepercayaan tinggi. Wilayah dengan jumlah titik panas terbanyak berada di Papua Selatan (1.405 titik).",
+  "model": "gemini-3.6-flash",
+  "ai": true,
   "facts": {
-    "jumlahHari": 6,
-    "periode": "2026-12-01 s.d. 2026-12-06",
-    "totalTitik": 2769,
-    "kepercayaanTinggi": 44,
-    "perubahanPeriodeSebelumnyaPersen": -45,
-    "perubahanTahunLaluPersen": 742,
+    "jumlahHari": 7,
+    "periode": "2026-12-01 s.d. 2026-12-07",
+    "totalTitik": 3264,
+    "kepercayaanTinggi": 49,
+    "perubahanPeriodeSebelumnyaPersen": -43,
+    "perubahanTahunLaluPersen": 817,
     "terbanyak": [
       {
         "provinsi": "Papua Selatan",
-        "titik": 1142
+        "titik": 1405
       },
       {
         "provinsi": "Kalimantan Timur",
-        "titik": 295
+        "titik": 336
       },
       {
         "provinsi": "Sulawesi Tenggara",
-        "titik": 175
+        "titik": 200
       }
     ],
     "terpadat": [
       {
         "provinsi": "Papua Selatan",
-        "per1000km2": 9.7
+        "per1000km2": 11.9
       },
       {
         "provinsi": "Sulawesi Tenggara",
-        "per1000km2": 4.8
+        "per1000km2": 5.5
       },
       {
-        "provinsi": "Maluku Utara",
-        "per1000km2": 4
+        "provinsi": "Kepulauan Bangka Belitung",
+        "per1000km2": 4.1
       }
     ],
     "kenaikanTerbesar": [
       {
         "provinsi": "Sumatera Selatan",
-        "tambahanTitik": 91
+        "tambahanTitik": 112
       },
       {
         "provinsi": "Kepulauan Bangka Belitung",
-        "tambahanTitik": 39
+        "tambahanTitik": 65
       },
       {
         "provinsi": "Sulawesi Barat",
-        "tambahanTitik": 36
+        "tambahanTitik": 38
       }
     ]
   },
   "provinsi": {
     "Aceh": {
-      "text": "Terdeteksi sebanyak 9 titik panas di Aceh pada periode pengamatan terkini. Jumlah ini menunjukkan perubahan naik 125% dibandingkan periode sebelumnya yang mencatat 4 titik panas.",
+      "text": "Provinsi Aceh mencatat 9 titik panas pada pengamatan terbaru. Jumlah tersebut menunjukkan perubahan naik 200% dari sebelumnya 3 titik panas.",
       "ai": true
     },
     "Bali": {
-      "text": "Tidak ada titik panas terdeteksi di Bali dengan catatan 0 titik panas pada periode ini.",
+      "text": "Tidak ada titik panas terdeteksi di Bali dengan catatan 0 titik panas.",
       "ai": true
     },
     "Banten": {
-      "text": "Banten mencatat keberadaan 5 titik panas pada periode terkini. Angka tersebut mengalami perubahan turun 17% dari periode sebelumnya yang memiliki 6 titik panas.",
+      "text": "Terdapat 6 titik panas yang terdeteksi di Banten. Terjadi perubahan naik 50% dibandingkan periode lalu saat ditemukan 4 titik panas.",
       "ai": true
     },
     "Bengkulu": {
-      "text": "Sebanyak 1 titik panas terpantau di wilayah Bengkulu pada periode terkini. Kondisi ini mencatat perubahan karena sebelumnya tidak ada titik panas dengan periode terdahulu mencatat 0 titik panas.",
+      "text": "Wilayah Bengkulu merekam sebanyak 5 titik panas. Catatan ini menunjukkan perubahan sebelumnya tidak ada titik panas dari 0 titik panas.",
       "ai": true
     },
     "DI Yogyakarta": {
-      "text": "Di wilayah DI Yogyakarta tercatat sebanyak 1 titik panas pada periode ini. Jumlah tersebut mengalami perubahan turun 67% dari catatan periode sebelumnya sebanyak 3 titik panas.",
+      "text": "Sebanyak 2 titik panas terpantau di DI Yogyakarta. Angka tersebut naik 100% dari 1 titik panas sebelumnya.",
       "ai": true
     },
     "DKI Jakarta": {
-      "text": "Tidak ada titik panas terdeteksi di DKI Jakarta dengan jumlah 0 titik panas pada periode terkini.",
+      "text": "Tidak ada titik panas terdeteksi di DKI Jakarta dengan catatan 0 titik panas.",
       "ai": true
     },
     "Gorontalo": {
-      "text": "Gorontalo mendeteksi sebanyak 14 titik panas pada periode pemantauan terkini. Terjadi perubahan naik 133% dibandingkan catatan periode terdahulu yang berjumlah 6 titik panas.",
+      "text": "Provinsi Gorontalo mencatat 15 titik panas. Terjadi kenaikan naik 114% dibandingkan sebelumnya yang berjumlah 7 titik panas.",
       "ai": true
     },
     "Jambi": {
-      "text": "Sebanyak 4 titik panas terdeteksi di wilayah Jambi pada periode ini. Angka tersebut mencatat perubahan turun 67% dibandingkan periode sebelumnya yang mencapai 12 titik panas.",
+      "text": "Terpantau 4 titik panas di wilayah Jambi. Jumlah ini turun 56% dari periode lalu yang mencatatkan 9 titik panas.",
       "ai": true
     },
     "Jawa Barat": {
-      "text": "Wilayah Jawa Barat mencatat keberadaan 10 titik panas pada periode pemantauan terkini. Jumlah ini mengalami perubahan naik 233% dari periode sebelumnya yang mencatat 3 titik panas.",
+      "text": "Jawa Barat mencatat sebanyak 19 titik panas. Angka ini menunjukkan perubahan naik 1800% dibanding sebelumnya sebanyak 1 titik panas.",
       "ai": true
     },
     "Jawa Tengah": {
-      "text": "Tercatat sebanyak 28 titik panas di Jawa Tengah selama periode pengamatan ini. Angka tersebut menunjukkan perubahan naik 87% dibandingkan periode terdahulu yang memiliki 15 titik panas.",
+      "text": "Di Jawa Tengah, terdeteksi 28 titik panas. Jumlah titik panas naik 460% dari periode terdahulu sebesar 5 titik panas.",
       "ai": true
     },
     "Jawa Timur": {
-      "text": "Sebanyak 46 titik panas terpantau di Jawa Timur pada periode pemantauan terkini. Catatan ini mengalami perubahan naik 18% dibandingkan periode sebelumnya yang mencatat 39 titik panas.",
+      "text": "Terdeteksi sebanyak 50 titik panas di Jawa Timur. Catatan tersebut naik 117% dibandingkan sebelumnya yang berjumlah 23 titik panas.",
       "ai": true
     },
     "Kalimantan Barat": {
-      "text": "Kalimantan Barat mendeteksi keberadaan 25 titik panas pada periode pengamatan saat ini. Angka ini mencatat perubahan turun 58% dibandingkan periode sebelumnya yang mencapai 59 titik panas.",
+      "text": "Kalimantan Barat merekam 26 titik panas. Terjadi penurunan sebesar turun 45% dari angka sebelumnya yakni 47 titik panas.",
       "ai": true
     },
     "Kalimantan Selatan": {
-      "text": "Sebanyak 59 titik panas tercatat di wilayah Kalimantan Selatan pada periode terkini. Terjadi perubahan turun 65% dibandingkan periode pengamatan sebelumnya yang berjumlah 170 titik panas.",
+      "text": "Terdapat 79 titik panas yang terpantau di Kalimantan Selatan. Angka ini turun 42% dari data sebelumnya sebanyak 136 titik panas.",
       "ai": true
     },
     "Kalimantan Tengah": {
-      "text": "Wilayah Kalimantan Tengah mendeteksi sebanyak 54 titik panas pada periode pengamatan ini. Jumlah tersebut memperlihatkan perubahan turun 36% dari periode sebelumnya yang mencatat 85 titik panas.",
+      "text": "Sebanyak 57 titik panas terdeteksi di Kalimantan Tengah. Jumlah ini turun 20% dibanding data terdahulu yaitu 71 titik panas.",
       "ai": true
     },
     "Kalimantan Timur": {
-      "text": "Terpantau sebanyak 440 titik panas di Kalimantan Timur selama periode terkini. Catatan tersebut mengalami perubahan turun 7% dibandingkan periode sebelumnya yang mencapai 474 titik panas.",
+      "text": "Kalimantan Timur mencatatkan 420 titik panas. Angka tersebut naik 22% dari sebelumnya yang berjumlah 344 titik panas.",
       "ai": true
     },
     "Kalimantan Utara": {
-      "text": "Kalimantan Utara mencatat keberadaan 29 titik panas pada periode pemantauan saat ini. Jumlah tersebut menunjukkan perubahan naik 383% dibandingkan periode terdahulu yang mencatat 6 titik panas.",
+      "text": "Di wilayah Kalimantan Utara, terdeteksi 28 titik panas. Terjadi kenaikan naik 600% dari 4 titik panas pada pengamatan terdahulu.",
       "ai": true
     },
     "Kepulauan Bangka Belitung": {
-      "text": "Sebanyak 22 titik panas terpantau di Kepulauan Bangka Belitung pada periode pengamatan ini. Terjadi perubahan naik 22% dibandingkan catatan periode terdahulu sebanyak 18 titik panas.",
+      "text": "Kepulauan Bangka Belitung mencatat 44 titik panas. Terjadi peningkatan naik 175% dibandingkan sebelumnya yang berjumlah 16 titik panas.",
       "ai": true
     },
     "Kepulauan Riau": {
-      "text": "Tidak ada titik panas terdeteksi di Kepulauan Riau dengan perolehan 0 titik panas pada periode terkini.",
+      "text": "Tidak ada titik panas terdeteksi di Kepulauan Riau dengan catatan 0 titik panas.",
       "ai": true
     },
     "Lampung": {
-      "text": "Wilayah Lampung mendeteksi sebanyak 19 titik panas pada periode pengamatan terkini. Angka tersebut mencatatkan perubahan naik 533% dibandingkan periode terdahulu yang berjumlah 3 titik panas.",
+      "text": "Sebanyak 20 titik panas terpantau di Lampung. Jumlah ini naik 567% dari pengamatan sebelumnya sebanyak 3 titik panas.",
       "ai": true
     },
     "Maluku": {
-      "text": "Tercatat keberadaan 97 titik panas di Maluku pada periode pengamatan saat ini. Jumlah ini memperlihatkan perubahan turun 56% dibandingkan periode sebelumnya yang mencapai 219 titik panas.",
+      "text": "Terdeteksi 91 titik panas di Maluku. Angka tersebut turun 56% dibandingkan data sebelumnya sejumlah 208 titik panas.",
       "ai": true
     },
     "Maluku Utara": {
-      "text": "Sebanyak 146 titik panas terpantau di wilayah Maluku Utara pada periode terkini. Angka ini menunjukkan perubahan turun 10% dari catatan periode terdahulu yang mencapai 162 titik panas.",
+      "text": "Provinsi Maluku Utara merekam 141 titik panas. Jumlah ini mengalami penurunan turun 27% dari sebelumnya 192 titik panas.",
       "ai": true
     },
     "Nusa Tenggara Barat": {
-      "text": "Nusa Tenggara Barat mendeteksi keberadaan 38 titik panas selama periode pengamatan ini. Jumlah tersebut mengalami perubahan turun 3% dibandingkan periode sebelumnya yang berjumlah 39 titik panas.",
+      "text": "Nusa Tenggara Barat mencatat sebanyak 38 titik panas. Terjadi kenaikan naik 12% dibanding data lalu yaitu 34 titik panas.",
       "ai": true
     },
     "Nusa Tenggara Timur": {
-      "text": "Sebanyak 68 titik panas terpantau di Nusa Tenggara Timur pada periode pemantauan terkini. Terjadi perubahan turun 39% dibandingkan catatan periode terdahulu yang mencapai 112 titik panas.",
+      "text": "Terdapat 71 titik panas yang terdeteksi di Nusa Tenggara Timur. Terjadi penurunan turun 34% jika dibandingkan dengan 108 titik panas sebelumnya.",
       "ai": true
     },
     "Papua": {
-      "text": "Wilayah Papua mencatat adanya 25 titik panas selama periode pengamatan saat ini. Jumlah ini memperlihatkan perubahan turun 4% dari catatan periode sebelumnya yang berjumlah 26 titik panas.",
+      "text": "Papua mencatatkan 19 titik panas. Angka ini menunjukkan penurunan turun 46% dari 35 titik panas sebelumnya.",
       "ai": true
     },
     "Papua Barat": {
-      "text": "Sebanyak 11 titik panas terdeteksi di Papua Barat pada periode pengamatan terkini. Angka ini menunjukkan perubahan naik 120% dibandingkan catatan periode terdahulu sebanyak 5 titik panas.",
+      "text": "Sebanyak 19 titik panas terpantau di Papua Barat. Jumlah tersebut naik 217% dari sebelumnya yang tercatat 6 titik panas.",
       "ai": true
     },
     "Papua Barat Daya": {
-      "text": "Terpantau sebanyak 21 titik panas di Papua Barat Daya pada periode pengamatan ini. Jumlah tersebut mengalami perubahan naik 50% dibandingkan periode sebelumnya yang mencatat 14 titik panas.",
+      "text": "Di Papua Barat Daya, terdeteksi 40 titik panas. Angka ini naik 186% dibanding data sebelumnya sejumlah 14 titik panas.",
       "ai": true
     },
     "Papua Pegunungan": {
-      "text": "Papua Pegunungan mendeteksi keberadaan 21 titik panas selama periode pemantauan terkini. Angka tersebut mencatat perubahan turun 12% dari periode sebelumnya yang berjumlah 24 titik panas.",
+      "text": "Wilayah Papua Pegunungan mencatat 18 titik panas. Terjadi penurunan turun 33% dari 27 titik panas pada periode sebelumnya.",
       "ai": true
     },
     "Papua Selatan": {
-      "text": "Sebanyak 1.094 titik panas tercatat di wilayah Papua Selatan pada periode pengamatan terkini. Catatan ini memperlihatkan perubahan turun 69% dibandingkan periode sebelumnya yang mencapai 3.498 titik panas.",
+      "text": "Terpantau 1.160 titik panas di Papua Selatan. Angka ini turun 69% dibanding sebelumnya yang mencapai 3.790 titik panas.",
       "ai": true
     },
     "Papua Tengah": {
-      "text": "Tercatat sebanyak 8 titik panas di Papua Tengah pada periode pemantauan saat ini. Jumlah tersebut mengalami perubahan naik 100% dibandingkan periode terdahulu yang mencatat 4 titik panas.",
+      "text": "Terdeteksi 8 titik panas di Papua Tengah. Jumlah ini naik 100% dari pengamatan terdahulu sebanyak 4 titik panas.",
       "ai": true
     },
     "Riau": {
-      "text": "Wilayah Riau mendeteksi keberadaan 5 titik panas pada periode pengamatan terkini. Angka tersebut menunjukkan perubahan turun 29% dibandingkan catatan periode sebelumnya sebanyak 7 titik panas.",
+      "text": "Provinsi Riau mencatatkan 9 titik panas. Terjadi perubahan naik 80% dari sebelumnya 5 titik panas.",
       "ai": true
     },
     "Sulawesi Barat": {
-      "text": "Sebanyak 40 titik panas terpantau di Sulawesi Barat selama periode pengamatan terkini. Jumlah ini mencatat perubahan naik 700% dari catatan periode sebelumnya yang berjumlah 5 titik panas.",
+      "text": "Terdapat 40 titik panas yang terdeteksi di Sulawesi Barat. Angka ini naik 3900% dibanding sebelumnya yang mencatatkan 1 titik panas.",
       "ai": true
     },
     "Sulawesi Selatan": {
-      "text": "Tercatat sebanyak 81 titik panas di wilayah Sulawesi Selatan pada periode pemantauan ini. Catatan ini mengalami perubahan turun 42% dibandingkan periode terdahulu yang mencapai 139 titik panas.",
+      "text": "Sulawesi Selatan merekam sebanyak 89 titik panas. Catatan ini turun 15% dari data sebelumnya sejumlah 105 titik panas.",
       "ai": true
     },
     "Sulawesi Tengah": {
-      "text": "Sulawesi Tengah mendeteksi sebanyak 184 titik panas pada periode pengamatan saat ini. Angka tersebut memperlihatkan perubahan naik 14% dari periode sebelumnya yang mencatat 162 titik panas.",
+      "text": "Terpantau 186 titik panas di Sulawesi Tengah. Terjadi kenaikan naik 7% dibanding pengamatan lalu sebanyak 174 titik panas.",
       "ai": true
     },
     "Sulawesi Tenggara": {
-      "text": "Sebanyak 319 titik panas terdeteksi di wilayah Sulawesi Tenggara pada periode pengamatan ini. Terjadi perubahan turun 46% dibandingkan catatan periode sebelumnya yang mencapai 591 titik panas.",
+      "text": "Sulawesi Tenggara mencatat 257 titik panas. Jumlah tersebut turun 57% dari periode terdahulu yang berjumlah 599 titik panas.",
       "ai": true
     },
     "Sulawesi Utara": {
-      "text": "Wilayah Sulawesi Utara mencatat keberadaan 17 titik panas pada periode terkini. Jumlah ini menunjukkan perubahan turun 45% dibandingkan periode terdahulu yang memiliki 31 titik panas.",
+      "text": "Sebanyak 15 titik panas terdeteksi di Sulawesi Utara. Terjadi penurunan turun 44% dari angka sebelumnya yakni 27 titik panas.",
       "ai": true
     },
     "Sumatera Barat": {
-      "text": "Tidak ada titik panas terdeteksi di Sumatera Barat dengan laporan 0 titik panas pada periode pengamatan terkini.",
+      "text": "Terpantau 1 titik panas di Sumatera Barat. Data menunjukkan perubahan sebelumnya tidak ada titik panas dari 0 titik panas.",
       "ai": true
     },
     "Sumatera Selatan": {
-      "text": "Sebanyak 121 titik panas terpantau di wilayah Sumatera Selatan pada periode pengamatan ini. Angka tersebut mengalami perubahan naik 29% dibandingkan periode sebelumnya yang mencatat 94 titik panas.",
+      "text": "Sumatera Selatan mencatatkan 144 titik panas. Angka ini naik 148% jika dibandingkan dengan 58 titik panas sebelumnya.",
       "ai": true
     },
     "Sumatera Utara": {
-      "text": "Tercatat sebanyak 8 titik panas di Sumatera Utara pada periode pemantauan terkini. Jumlah ini menunjukkan perubahan naik 167% dari periode sebelumnya yang memiliki 3 titik panas.",
+      "text": "Di Sumatera Utara, terdeteksi 8 titik panas. Terjadi kenaikan naik 700% dari 1 titik panas pada pengamatan sebelumnya.",
       "ai": true
     }
   },
-  "provinsiModel": "gemini-3.8-flash",
-  "provinsiSampai": "2026-12-05",
-  "generatedAt": "2026-12-07T02:34:53.714Z"
+  "provinsiModel": "gemini-3.6-flash",
+  "provinsiSampai": "2026-12-06",
+  "generatedAt": "2026-12-07T13:21:05.671Z"
 }
