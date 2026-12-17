@@ -1,54 +1,54 @@
 {
-  "text": "Pada periode 11 Desember 2026 sampai 17 Desember 2026 (7 hari), terdeteksi total 2.067 titik panas di Indonesia dengan perubahan turun 36% dibanding periode sebelumnya. Dari keseluruhan titik tersebut, terdapat 17 titik panas dengan tingkat kepercayaan tinggi. Wilayah dengan titik panas terbanyak tercatat di Kalimantan Timur (671 titik) dan Papua Selatan (599 titik).",
-  "model": "gemini-3.6-flash",
-  "ai": true,
+  "text": "Dalam 7 hari terakhir terdeteksi 2.183 titik panas di Indonesia, turun 32% dibanding 7 hari sebelumnya, 20 di antaranya berkepercayaan tinggi. Terbanyak di Kalimantan Timur (692), Papua Selatan (651), Sulawesi Tengah (136). Kenaikan terbesar terjadi di Kalimantan Timur (+396 titik).",
+  "model": null,
+  "ai": false,
   "facts": {
     "jumlahHari": 7,
     "periode": "2026-12-11 s.d. 2026-12-17",
-    "totalTitik": 2067,
-    "kepercayaanTinggi": 17,
-    "perubahanPeriodeSebelumnyaPersen": -36,
-    "perubahanTahunLaluPersen": 584,
+    "totalTitik": 2183,
+    "kepercayaanTinggi": 20,
+    "perubahanPeriodeSebelumnyaPersen": -32,
+    "perubahanTahunLaluPersen": 623,
     "terbanyak": [
       {
         "provinsi": "Kalimantan Timur",
-        "titik": 671
+        "titik": 692
       },
       {
         "provinsi": "Papua Selatan",
-        "titik": 599
+        "titik": 651
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "titik": 134
+        "titik": 136
       }
     ],
     "terpadat": [
       {
         "provinsi": "Kalimantan Timur",
-        "per1000km2": 5.3
+        "per1000km2": 5.5
       },
       {
         "provinsi": "Papua Selatan",
-        "per1000km2": 5.1
+        "per1000km2": 5.5
       },
       {
         "provinsi": "Sulawesi Tenggara",
-        "per1000km2": 2.8
+        "per1000km2": 2.9
       }
     ],
     "kenaikanTerbesar": [
       {
         "provinsi": "Kalimantan Timur",
-        "tambahanTitik": 375
+        "tambahanTitik": 396
+      },
+      {
+        "provinsi": "Kalimantan Tengah",
+        "tambahanTitik": 12
       },
       {
         "provinsi": "Kalimantan Utara",
         "tambahanTitik": 12
-      },
-      {
-        "provinsi": "Banten",
-        "tambahanTitik": 7
       }
     ]
   },
@@ -208,5 +208,5 @@
   },
   "provinsiModel": null,
   "provinsiSampai": "2026-12-16",
-  "generatedAt": "2026-12-17T05:54:17.424Z"
+  "generatedAt": "2026-12-17T13:03:31.445Z"
 }
