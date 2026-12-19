@@ -1,7 +1,7 @@
 {
-  "text": "Sebanyak 2.088 titik panas terdeteksi di Indonesia pada periode 13 Desember 2026 sampai 19 Desember 2026 (7 hari), atau turun 30% dibanding periode sebelumnya. Dari jumlah tersebut, tercatat sebanyak 12 titik panas dengan tingkat kepercayaan tinggi. Sementara itu, sebaran titik panas terbanyak berada di Kalimantan Timur (637 titik).",
-  "model": "gemini-3.8-flash",
-  "ai": true,
+  "text": "Dalam 7 hari terakhir terdeteksi 2.088 titik panas di Indonesia, turun 30% dibanding 7 hari sebelumnya, 12 di antaranya berkepercayaan tinggi. Terbanyak di Kalimantan Timur (637), Papua Selatan (606), Sulawesi Tengah (178). Kenaikan terbesar terjadi di Kalimantan Timur (+214 titik).",
+  "model": null,
+  "ai": false,
   "facts": {
     "jumlahHari": 7,
     "periode": "2026-12-13 s.d. 2026-12-19",
@@ -54,16 +54,16 @@
   },
   "provinsi": {
     "Aceh": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 3 titik panas di Aceh, peringkat 27 dari 38 provinsi. Jumlahnya turun 57% dibanding 7 hari sebelumnya. Kepadatannya 0,1 titik per 1.000 km².",
-      "ai": false
+      "text": "Terdeteksi 3 titik panas di Aceh selama 7 hari terakhir. Angka ini turun 57% dibandingkan periode sebelumnya yang mencatat 7 titik panas.",
+      "ai": true
     },
     "Bali": {
       "text": "Tidak ada titik panas terdeteksi di Bali dalam 7 hari sampai 18 Desember.",
       "ai": false
     },
     "Banten": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 6 titik panas di Banten, peringkat 22 dari 38 provinsi. Jumlahnya turun 50% dibanding 7 hari sebelumnya. Kepadatannya 0,6 titik per 1.000 km².",
-      "ai": false
+      "text": "Sebanyak 6 titik panas terpantau di Banten dalam 7 hari terakhir. Jumlah tersebut turun 50% dari 12 titik panas pada periode sebelumnya.",
+      "ai": true
     },
     "Bengkulu": {
       "text": "Tidak ada titik panas terdeteksi di Bengkulu dalam 7 hari sampai 18 Desember.",
@@ -78,135 +78,135 @@
       "ai": false
     },
     "Gorontalo": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 4 titik panas di Gorontalo, peringkat 24 dari 38 provinsi. Jumlahnya turun 64% dibanding 7 hari sebelumnya. Kepadatannya 0,3 titik per 1.000 km².",
-      "ai": false
+      "text": "Gorontalo mencatat 4 titik panas pada periode 7 hari terakhir. Catatan ini menunjukkan penurunan sebesar turun 64% dari 11 titik panas sebelumnya.",
+      "ai": true
     },
     "Jambi": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 4 titik panas di Jambi, peringkat 24 dari 38 provinsi. Jumlahnya turun 81% dibanding 7 hari sebelumnya. Kepadatannya 0,1 titik per 1.000 km².",
-      "ai": false
+      "text": "Dalam 7 hari terakhir, terdapat 4 titik panas yang terdeteksi di Jambi. Angka ini turun 81% bila dibandingkan dengan 21 titik panas pada periode lalu.",
+      "ai": true
     },
     "Jawa Barat": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 9 titik panas di Jawa Barat, peringkat 19 dari 38 provinsi. Jumlahnya turun 50% dibanding 7 hari sebelumnya. Kepadatannya 0,2 titik per 1.000 km².",
-      "ai": false
+      "text": "Sebanyak 9 titik panas terdeteksi di Jawa Barat selama kurun waktu 7 hari terakhir. Jumlah ini turun 50% dari catatan 18 titik panas sebelumnya.",
+      "ai": true
     },
     "Jawa Tengah": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 7 titik panas di Jawa Tengah, peringkat 20 dari 38 provinsi. Jumlahnya turun 12% dibanding 7 hari sebelumnya. Kepadatannya 0,2 titik per 1.000 km².",
-      "ai": false
+      "text": "Jawa Tengah mencatat kemunculan 7 titik panas dalam pengamatan 7 hari terakhir. Angka tersebut turun 12% dibandingkan pekan sebelumnya yang memiliki 8 titik panas.",
+      "ai": true
     },
     "Jawa Timur": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 17 titik panas di Jawa Timur, peringkat 16 dari 38 provinsi. Jumlahnya turun 60% dibanding 7 hari sebelumnya. Kepadatannya 0,4 titik per 1.000 km².",
-      "ai": false
+      "text": "Terdapat 17 titik panas yang terpantau di Jawa Timur selama 7 hari terakhir. Terjadi perubahan turun 60% dari periode sebelumnya yang mencapai 43 titik panas.",
+      "ai": true
     },
     "Kalimantan Barat": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 20 titik panas di Kalimantan Barat, peringkat 13 dari 38 provinsi. Jumlahnya turun 52% dibanding 7 hari sebelumnya. Kepadatannya 0,1 titik per 1.000 km².",
-      "ai": false
+      "text": "Kalimantan Barat mencatat 20 titik panas dalam rentang waktu 7 hari terakhir. Jumlah ini turun 52% jika dibandingkan dengan 42 titik panas pada periode sebelumnya.",
+      "ai": true
     },
     "Kalimantan Selatan": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 98 titik panas di Kalimantan Selatan, peringkat 6 dari 38 provinsi. Jumlahnya turun 8% dibanding 7 hari sebelumnya. Kepadatannya 2,6 titik per 1.000 km².",
-      "ai": false
+      "text": "Sebanyak 98 titik panas terdeteksi di Kalimantan Selatan selama 7 hari terakhir. Capaian ini menempatkan provinsi tersebut pada peringkatJumlah 6 dari 38 dengan perubahan turun 8%.",
+      "ai": true
     },
     "Kalimantan Tengah": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 61 titik panas di Kalimantan Tengah, peringkat 8 dari 38 provinsi. Jumlahnya naik 85% dibanding 7 hari sebelumnya. Kepadatannya 0,4 titik per 1.000 km².",
-      "ai": false
+      "text": "Terpantau sebanyak 61 titik panas di Kalimantan Tengah dalam periode 7 hari terakhir. Angka ini naik 85% dari 33 titik panas yang tercatat pada 7 hari sebelumnya.",
+      "ai": true
     },
     "Kalimantan Timur": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 712 titik panas di Kalimantan Timur, peringkat 1 dari 38 provinsi. Jumlahnya naik 101% dibanding 7 hari sebelumnya. Kepadatannya 5,6 titik per 1.000 km².",
-      "ai": false
+      "text": "Kalimantan Timur mencatatkan 712 titik panas selama kurun waktu 7 hari terakhir. Jumlah ini naik 101% dari 354 titik panas dan berada pada peringkatJumlah 1 dari 38.",
+      "ai": true
     },
     "Kalimantan Utara": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 19 titik panas di Kalimantan Utara, peringkat 14 dari 38 provinsi. Jumlahnya naik 280% dibanding 7 hari sebelumnya. Kepadatannya 0,3 titik per 1.000 km².",
-      "ai": false
+      "text": "Sebanyak 19 titik panas terdeteksi di wilayah Kalimantan Utara dalam 7 hari terakhir. Terjadi lonjakan sebesar naik 280% dibanding 5 titik panas pada periode sebelumnya.",
+      "ai": true
     },
     "Kepulauan Bangka Belitung": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 18 titik panas di Kepulauan Bangka Belitung, peringkat 15 dari 38 provinsi. Jumlahnya turun 81% dibanding 7 hari sebelumnya. Kepadatannya 1,1 titik per 1.000 km².",
-      "ai": false
+      "text": "Tercatat 18 titik panas di Kepulauan Bangka Belitung selama rentang 7 hari terakhir. Jumlah ini menunjukkan tren turun 81% dari sebelumnya 96 titik panas.",
+      "ai": true
     },
     "Kepulauan Riau": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 4 titik panas di Kepulauan Riau, peringkat 24 dari 38 provinsi. Jumlahnya naik 100% dibanding 7 hari sebelumnya. Kepadatannya 0,5 titik per 1.000 km².",
-      "ai": false
+      "text": "Dalam 7 hari terakhir, Kepulauan Riau mencatat keberadaan 4 titik panas. Angka tersebut naik 100% dari 2 titik panas pada periode pengamatan sebelumnya.",
+      "ai": true
     },
     "Lampung": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 1 titik panas di Lampung, peringkat 30 dari 38 provinsi. Jumlahnya turun 97% dibanding 7 hari sebelumnya. Kepadatannya 0 titik per 1.000 km².",
-      "ai": false
+      "text": "Hanya 1 titik panas yang terdeteksi di Lampung selama 7 hari terakhir. Jumlah ini mengalami perubahan turun 97% dibanding 36 titik panas pada periode sebelumnya.",
+      "ai": true
     },
     "Maluku": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 22 titik panas di Maluku, peringkat 11 dari 38 provinsi. Jumlahnya turun 57% dibanding 7 hari sebelumnya. Kepadatannya 0,5 titik per 1.000 km².",
-      "ai": false
+      "text": "Sebanyak 22 titik panas terpantau di Maluku sepanjang 7 hari terakhir. Terjadi penurunan turun 57% dari periode sebelumnya yang mencatat 51 titik panas.",
+      "ai": true
     },
     "Maluku Utara": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 123 titik panas di Maluku Utara, peringkat 5 dari 38 provinsi. Jumlahnya naik 1% dibanding 7 hari sebelumnya. Kepadatannya 3,9 titik per 1.000 km².",
-      "ai": false
+      "text": "Maluku Utara mencatat 123 titik panas selama periode 7 hari terakhir. Angka ini naik 1% dibandingkan catatan 122 titik panas pada 7 hari sebelumnya.",
+      "ai": true
     },
     "Nusa Tenggara Barat": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 5 titik panas di Nusa Tenggara Barat, peringkat 23 dari 38 provinsi. Jumlahnya turun 77% dibanding 7 hari sebelumnya. Kepadatannya 0,3 titik per 1.000 km².",
-      "ai": false
+      "text": "Terdapat 5 titik panas yang terdeteksi di Nusa Tenggara Barat selama 7 hari terakhir. Jumlah tersebut turun 77% jika dibandingkan dengan 22 titik panas sebelumnya.",
+      "ai": true
     },
     "Nusa Tenggara Timur": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 21 titik panas di Nusa Tenggara Timur, peringkat 12 dari 38 provinsi. Jumlahnya turun 53% dibanding 7 hari sebelumnya. Kepadatannya 0,5 titik per 1.000 km².",
-      "ai": false
+      "text": "Sebanyak 21 titik panas terpantau di Nusa Tenggara Timur dalam 7 hari terakhir. Angka ini turun 53% dari periode sebelumnya yang mencatatkan 45 titik panas.",
+      "ai": true
     },
     "Papua": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 13 titik panas di Papua, peringkat 18 dari 38 provinsi. Jumlahnya turun 13% dibanding 7 hari sebelumnya. Kepadatannya 0,2 titik per 1.000 km².",
-      "ai": false
+      "text": "Papua mencatat 13 titik panas pada pengamatan selama 7 hari terakhir. Terjadi perubahan turun 13% dibandingkan periode sebelumnya yang memiliki 15 titik panas.",
+      "ai": true
     },
     "Papua Barat": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 2 titik panas di Papua Barat, peringkat 28 dari 38 provinsi. Jumlahnya turun 87% dibanding 7 hari sebelumnya. Kepadatannya 0 titik per 1.000 km².",
-      "ai": false
+      "text": "Sebanyak 2 titik panas terdeteksi di Papua Barat selama periode 7 hari terakhir. Jumlah ini turun 87% dari 16 titik panas yang terpantau pada periode lalu.",
+      "ai": true
     },
     "Papua Barat Daya": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 33 titik panas di Papua Barat Daya, peringkat 10 dari 38 provinsi. Jumlahnya turun 15% dibanding 7 hari sebelumnya. Kepadatannya 0,8 titik per 1.000 km².",
-      "ai": false
+      "text": "Tercatat 33 titik panas di Papua Barat Daya dalam 7 hari terakhir. Terjadi penurunan turun 15% dari 39 titik panas pada 7 hari sebelumnya.",
+      "ai": true
     },
     "Papua Pegunungan": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 1 titik panas di Papua Pegunungan, peringkat 30 dari 38 provinsi. Kepadatannya 0 titik per 1.000 km².",
-      "ai": false
+      "text": "Papua Pegunungan mencatat 1 titik panas dalam pengamatan 7 hari terakhir. Jumlah tersebut berstatus tetap 0% jika disandingkan dengan 1 titik panas sebelumnya.",
+      "ai": true
     },
     "Papua Selatan": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 684 titik panas di Papua Selatan, peringkat 2 dari 38 provinsi. Jumlahnya turun 47% dibanding 7 hari sebelumnya. Kepadatannya 5,8 titik per 1.000 km².",
-      "ai": false
+      "text": "Sebanyak 684 titik panas terdeteksi di Papua Selatan selama rentang 7 hari terakhir. Angka ini turun 47% dibandingkan catatan 1.290 titik panas pada periode sebelumnya.",
+      "ai": true
     },
     "Papua Tengah": {
       "text": "Tidak ada titik panas terdeteksi di Papua Tengah dalam 7 hari sampai 18 Desember.",
       "ai": false
     },
     "Riau": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 7 titik panas di Riau, peringkat 20 dari 38 provinsi. Jumlahnya turun 36% dibanding 7 hari sebelumnya. Kepadatannya 0,1 titik per 1.000 km².",
-      "ai": false
+      "text": "Terdapat 7 titik panas yang terpantau di Riau selama periode 7 hari terakhir. Angka ini turun 36% dari catatan 11 titik panas pada 7 hari sebelumnya.",
+      "ai": true
     },
     "Sulawesi Barat": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 1 titik panas di Sulawesi Barat, peringkat 30 dari 38 provinsi. Jumlahnya turun 86% dibanding 7 hari sebelumnya. Kepadatannya 0,1 titik per 1.000 km².",
-      "ai": false
+      "text": "Hanya 1 titik panas yang terdeteksi di Sulawesi Barat dalam kurun 7 hari terakhir. Jumlah tersebut turun 86% dari periode sebelumnya yang mencapai 7 titik panas.",
+      "ai": true
     },
     "Sulawesi Selatan": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 68 titik panas di Sulawesi Selatan, peringkat 7 dari 38 provinsi. Jumlahnya naik 3% dibanding 7 hari sebelumnya. Kepadatannya 1,5 titik per 1.000 km².",
-      "ai": false
+      "text": "Sulawesi Selatan mencatatkan 68 titik panas selama periode 7 hari terakhir. Terdapat perubahan naik 3% jika dibandingkan dengan 66 titik panas sebelumnya.",
+      "ai": true
     },
     "Sulawesi Tengah": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 164 titik panas di Sulawesi Tengah, peringkat 3 dari 38 provinsi. Jumlahnya turun 1% dibanding 7 hari sebelumnya. Kepadatannya 2,7 titik per 1.000 km².",
-      "ai": false
+      "text": "Sebanyak 164 titik panas terpantau di Sulawesi Tengah dalam 7 hari terakhir. Jumlah ini turun 1% dibandingkan dengan 166 titik panas pada periode sebelumnya.",
+      "ai": true
     },
     "Sulawesi Tenggara": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 135 titik panas di Sulawesi Tenggara, peringkat 4 dari 38 provinsi. Jumlahnya turun 37% dibanding 7 hari sebelumnya. Kepadatannya 3,7 titik per 1.000 km².",
-      "ai": false
+      "text": "Tercatat 135 titik panas di Sulawesi Tenggara selama rentang waktu 7 hari terakhir. Terjadi penurunan turun 37% dari catatan 216 titik panas sebelumnya.",
+      "ai": true
     },
     "Sulawesi Utara": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 14 titik panas di Sulawesi Utara, peringkat 17 dari 38 provinsi. Jumlahnya turun 36% dibanding 7 hari sebelumnya. Kepadatannya 1 titik per 1.000 km².",
-      "ai": false
+      "text": "Sebanyak 14 titik panas terdeteksi di Sulawesi Utara pada pengamatan 7 hari terakhir. Angka ini turun 36% dari 22 titik panas yang terpantau pada pekan lalu.",
+      "ai": true
     },
     "Sumatera Barat": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 2 titik panas di Sumatera Barat, peringkat 28 dari 38 provinsi. Jumlahnya turun 60% dibanding 7 hari sebelumnya. Kepadatannya 0 titik per 1.000 km².",
-      "ai": false
+      "text": "Terdapat 2 titik panas di Sumatera Barat dalam pengamatan 7 hari terakhir. Jumlah ini turun 60% dibandingkan 5 titik panas pada kurun waktu sebelumnya.",
+      "ai": true
     },
     "Sumatera Selatan": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 38 titik panas di Sumatera Selatan, peringkat 9 dari 38 provinsi. Jumlahnya turun 84% dibanding 7 hari sebelumnya. Kepadatannya 0,4 titik per 1.000 km².",
-      "ai": false
+      "text": "Sebanyak 38 titik panas terdeteksi di Sumatera Selatan selama 7 hari terakhir. Catatan tersebut menunjukkan penurunan turun 84% dari 243 titik panas sebelumnya.",
+      "ai": true
     },
     "Sumatera Utara": {
-      "text": "Dalam 7 hari sampai 18 Desember terdeteksi 1 titik panas di Sumatera Utara, peringkat 30 dari 38 provinsi. Jumlahnya turun 67% dibanding 7 hari sebelumnya. Kepadatannya 0 titik per 1.000 km².",
-      "ai": false
+      "text": "Hanya 1 titik panas yang terpantau di Sumatera Utara sepanjang 7 hari terakhir. Angka ini mengalami perubahan turun 67% dari 3 titik panas pada periode lalu.",
+      "ai": true
     }
   },
-  "provinsiModel": null,
+  "provinsiModel": "gemini-3.8-flash",
   "provinsiSampai": "2026-12-18",
-  "generatedAt": "2026-12-19T21:17:57.071Z"
+  "generatedAt": "2026-12-19T23:56:30.515Z"
 }
