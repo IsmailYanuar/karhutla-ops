@@ -1,26 +1,26 @@
 {
-  "text": "Dalam 7 hari terakhir terdeteksi 2.023 titik panas di Indonesia, turun 32% dibanding 7 hari sebelumnya, 12 di antaranya berkepercayaan tinggi. Terbanyak di Kalimantan Timur (615), Papua Selatan (604), Sulawesi Tengah (176). Kenaikan terbesar terjadi di Kalimantan Timur (+192 titik).",
-  "model": null,
-  "ai": false,
+  "text": "Sebanyak 2.088 titik panas terdeteksi di Indonesia pada periode 13 Desember 2026 sampai 19 Desember 2026 (7 hari), atau turun 30% dibanding periode sebelumnya. Dari jumlah tersebut, tercatat sebanyak 12 titik panas dengan tingkat kepercayaan tinggi. Sementara itu, sebaran titik panas terbanyak berada di Kalimantan Timur (637 titik).",
+  "model": "gemini-3.8-flash",
+  "ai": true,
   "facts": {
     "jumlahHari": 7,
     "periode": "2026-12-13 s.d. 2026-12-19",
-    "totalTitik": 2023,
+    "totalTitik": 2088,
     "kepercayaanTinggi": 12,
-    "perubahanPeriodeSebelumnyaPersen": -32,
-    "perubahanTahunLaluPersen": 459,
+    "perubahanPeriodeSebelumnyaPersen": -30,
+    "perubahanTahunLaluPersen": 477,
     "terbanyak": [
       {
         "provinsi": "Kalimantan Timur",
-        "titik": 615
+        "titik": 637
       },
       {
         "provinsi": "Papua Selatan",
-        "titik": 604
+        "titik": 606
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "titik": 176
+        "titik": 178
       }
     ],
     "terpadat": [
@@ -30,17 +30,17 @@
       },
       {
         "provinsi": "Kalimantan Timur",
-        "per1000km2": 4.8
+        "per1000km2": 5
       },
       {
-        "provinsi": "Sulawesi Tenggara",
-        "per1000km2": 3.8
+        "provinsi": "Maluku Utara",
+        "per1000km2": 4.1
       }
     ],
     "kenaikanTerbesar": [
       {
         "provinsi": "Kalimantan Timur",
-        "tambahanTitik": 192
+        "tambahanTitik": 214
       },
       {
         "provinsi": "Kalimantan Tengah",
@@ -208,5 +208,5 @@
   },
   "provinsiModel": null,
   "provinsiSampai": "2026-12-18",
-  "generatedAt": "2026-12-19T17:05:50.793Z"
+  "generatedAt": "2026-12-19T21:17:57.071Z"
 }
