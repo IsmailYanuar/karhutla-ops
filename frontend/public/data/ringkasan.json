@@ -1,36 +1,36 @@
 {
-  "text": "Dalam 7 hari terakhir terdeteksi 1.519 titik panas di Indonesia, turun 36% dibanding 7 hari sebelumnya, 9 di antaranya berkepercayaan tinggi. Terbanyak di Kalimantan Timur (475), Papua Selatan (356), Sulawesi Tengah (163). Kenaikan terbesar terjadi di Maluku Utara (+17 titik).",
+  "text": "Dalam 7 hari terakhir terdeteksi 1.546 titik panas di Indonesia, turun 35% dibanding 7 hari sebelumnya, 9 di antaranya berkepercayaan tinggi. Terbanyak di Kalimantan Timur (477), Papua Selatan (364), Sulawesi Tengah (164). Kenaikan terbesar terjadi di Maluku Utara (+28 titik).",
   "model": null,
   "ai": false,
   "facts": {
     "jumlahHari": 7,
     "periode": "2026-12-15 s.d. 2026-12-21",
-    "totalTitik": 1519,
+    "totalTitik": 1546,
     "kepercayaanTinggi": 9,
-    "perubahanPeriodeSebelumnyaPersen": -36,
-    "perubahanTahunLaluPersen": 254,
+    "perubahanPeriodeSebelumnyaPersen": -35,
+    "perubahanTahunLaluPersen": 260,
     "terbanyak": [
       {
         "provinsi": "Kalimantan Timur",
-        "titik": 475
+        "titik": 477
       },
       {
         "provinsi": "Papua Selatan",
-        "titik": 356
+        "titik": 364
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "titik": 163
+        "titik": 164
       }
     ],
     "terpadat": [
       {
-        "provinsi": "Kalimantan Timur",
-        "per1000km2": 3.7
+        "provinsi": "Maluku Utara",
+        "per1000km2": 4
       },
       {
-        "provinsi": "Maluku Utara",
-        "per1000km2": 3.6
+        "provinsi": "Kalimantan Timur",
+        "per1000km2": 3.8
       },
       {
         "provinsi": "Sulawesi Tenggara",
@@ -40,11 +40,11 @@
     "kenaikanTerbesar": [
       {
         "provinsi": "Maluku Utara",
-        "tambahanTitik": 17
+        "tambahanTitik": 28
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "tambahanTitik": 12
+        "tambahanTitik": 13
       },
       {
         "provinsi": "Kalimantan Tengah",
@@ -208,5 +208,5 @@
   },
   "provinsiModel": null,
   "provinsiSampai": "2026-12-20",
-  "generatedAt": "2026-12-21T15:17:26.849Z"
+  "generatedAt": "2026-12-21T22:42:22.562Z"
 }
