@@ -1,54 +1,54 @@
 {
-  "text": "Dalam 7 hari terakhir terdeteksi 1.546 titik panas di Indonesia, turun 35% dibanding 7 hari sebelumnya, 9 di antaranya berkepercayaan tinggi. Terbanyak di Kalimantan Timur (477), Papua Selatan (364), Sulawesi Tengah (164). Kenaikan terbesar terjadi di Maluku Utara (+28 titik).",
+  "text": "Dalam 6 hari terakhir terdeteksi 1.166 titik panas di Indonesia, turun 45% dibanding 6 hari sebelumnya, 8 di antaranya berkepercayaan tinggi. Terbanyak di Kalimantan Timur (384), Papua Selatan (185), Sulawesi Tengah (149). Kenaikan terbesar terjadi di Sulawesi Tenggara (+48 titik).",
   "model": null,
   "ai": false,
   "facts": {
-    "jumlahHari": 7,
-    "periode": "2026-12-15 s.d. 2026-12-21",
-    "totalTitik": 1546,
-    "kepercayaanTinggi": 9,
-    "perubahanPeriodeSebelumnyaPersen": -35,
-    "perubahanTahunLaluPersen": 260,
+    "jumlahHari": 6,
+    "periode": "2026-12-16 s.d. 2026-12-21",
+    "totalTitik": 1166,
+    "kepercayaanTinggi": 8,
+    "perubahanPeriodeSebelumnyaPersen": -45,
+    "perubahanTahunLaluPersen": 200,
     "terbanyak": [
       {
         "provinsi": "Kalimantan Timur",
-        "titik": 477
+        "titik": 384
       },
       {
         "provinsi": "Papua Selatan",
-        "titik": 364
+        "titik": 185
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "titik": 164
+        "titik": 149
       }
     ],
     "terpadat": [
       {
         "provinsi": "Maluku Utara",
-        "per1000km2": 4
-      },
-      {
-        "provinsi": "Kalimantan Timur",
-        "per1000km2": 3.8
+        "per1000km2": 3.5
       },
       {
         "provinsi": "Sulawesi Tenggara",
-        "per1000km2": 3.5
+        "per1000km2": 3.1
+      },
+      {
+        "provinsi": "Kalimantan Timur",
+        "per1000km2": 3
       }
     ],
     "kenaikanTerbesar": [
       {
-        "provinsi": "Maluku Utara",
-        "tambahanTitik": 28
+        "provinsi": "Sulawesi Tenggara",
+        "tambahanTitik": 48
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "tambahanTitik": 13
+        "tambahanTitik": 32
       },
       {
-        "provinsi": "Kalimantan Tengah",
-        "tambahanTitik": 9
+        "provinsi": "Maluku Utara",
+        "tambahanTitik": 29
       }
     ]
   },
@@ -208,5 +208,5 @@
   },
   "provinsiModel": null,
   "provinsiSampai": "2026-12-20",
-  "generatedAt": "2026-12-21T22:42:22.562Z"
+  "generatedAt": "2026-12-22T06:46:31.371Z"
 }
