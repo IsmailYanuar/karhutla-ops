@@ -1,36 +1,36 @@
 {
-  "text": "Dalam 7 hari terakhir terdeteksi 1.248 titik panas di Indonesia, turun 49% dibanding 7 hari sebelumnya, 9 di antaranya berkepercayaan tinggi. Terbanyak di Kalimantan Timur (405), Papua Selatan (185), Sulawesi Tengah (184). Kenaikan terbesar terjadi di Sulawesi Tengah (+41 titik).",
-  "model": null,
-  "ai": false,
+  "text": "Sebanyak 1.312 titik panas terdeteksi di Indonesia pada periode 16 Desember 2026 sampai 22 Desember 2026 (7 hari), dengan 9 titik berada pada tingkat kepercayaan tinggi. Jumlah tersebut tercatat turun 46% dibandingkan periode sebelumnya yang berdurasi sama. Wilayah dengan jumlah titik panas terbanyak berada di Kalimantan Timur dengan 413 titik.",
+  "model": "gemini-3.8-flash",
+  "ai": true,
   "facts": {
     "jumlahHari": 7,
     "periode": "2026-12-16 s.d. 2026-12-22",
-    "totalTitik": 1248,
+    "totalTitik": 1312,
     "kepercayaanTinggi": 9,
-    "perubahanPeriodeSebelumnyaPersen": -49,
-    "perubahanTahunLaluPersen": 186,
+    "perubahanPeriodeSebelumnyaPersen": -46,
+    "perubahanTahunLaluPersen": 200,
     "terbanyak": [
       {
         "provinsi": "Kalimantan Timur",
-        "titik": 405
+        "titik": 413
       },
       {
         "provinsi": "Papua Selatan",
-        "titik": 185
+        "titik": 198
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "titik": 184
+        "titik": 187
       }
     ],
     "terpadat": [
       {
         "provinsi": "Maluku Utara",
-        "per1000km2": 3.8
+        "per1000km2": 4.5
       },
       {
         "provinsi": "Kalimantan Timur",
-        "per1000km2": 3.2
+        "per1000km2": 3.3
       },
       {
         "provinsi": "Sulawesi Tenggara",
@@ -39,16 +39,16 @@
     ],
     "kenaikanTerbesar": [
       {
-        "provinsi": "Sulawesi Tengah",
-        "tambahanTitik": 41
+        "provinsi": "Maluku Utara",
+        "tambahanTitik": 50
       },
       {
-        "provinsi": "Maluku Utara",
-        "tambahanTitik": 27
+        "provinsi": "Sulawesi Tengah",
+        "tambahanTitik": 44
       },
       {
         "provinsi": "Jawa Tengah",
-        "tambahanTitik": 3
+        "tambahanTitik": 4
       }
     ]
   },
@@ -208,5 +208,5 @@
   },
   "provinsiModel": null,
   "provinsiSampai": "2026-12-21",
-  "generatedAt": "2026-12-22T16:48:28.983Z"
+  "generatedAt": "2026-12-22T23:06:08.288Z"
 }
