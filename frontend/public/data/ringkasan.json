@@ -1,46 +1,46 @@
 {
-  "text": "Pada periode 20 Desember 2026 sampai 26 Desember 2026 (7 hari), terdeteksi total 808 titik panas di Indonesia dengan 6 di antaranya berstatus kepercayaan tinggi. Jumlah tersebut turun 61% dibanding periode sebelumnya, tetapi naik 110% dibanding tahun lalu. Berdasarkan sebarannya, titik panas terbanyak tercatat di Kalimantan Timur (276 titik).",
-  "model": "gemini-3.6-flash",
-  "ai": true,
+  "text": "Dalam 7 hari terakhir terdeteksi 880 titik panas di Indonesia, turun 58% dibanding 7 hari sebelumnya, 5 di antaranya berkepercayaan tinggi. Terbanyak di Kalimantan Timur (290), Sulawesi Tengah (150), Maluku Utara (98). Kenaikan terbesar terjadi di Kalimantan Barat (+39 titik).",
+  "model": null,
+  "ai": false,
   "facts": {
     "jumlahHari": 7,
     "periode": "2026-12-20 s.d. 2026-12-26",
-    "totalTitik": 808,
-    "kepercayaanTinggi": 6,
-    "perubahanPeriodeSebelumnyaPersen": -61,
-    "perubahanTahunLaluPersen": 110,
+    "totalTitik": 880,
+    "kepercayaanTinggi": 5,
+    "perubahanPeriodeSebelumnyaPersen": -58,
+    "perubahanTahunLaluPersen": 129,
     "terbanyak": [
       {
         "provinsi": "Kalimantan Timur",
-        "titik": 276
+        "titik": 290
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "titik": 133
+        "titik": 150
       },
       {
         "provinsi": "Maluku Utara",
-        "titik": 84
+        "titik": 98
       }
     ],
     "terpadat": [
       {
         "provinsi": "Maluku Utara",
-        "per1000km2": 2.7
-      },
-      {
-        "provinsi": "Kalimantan Timur",
-        "per1000km2": 2.2
+        "per1000km2": 3.1
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "per1000km2": 2.2
+        "per1000km2": 2.4
+      },
+      {
+        "provinsi": "Kalimantan Timur",
+        "per1000km2": 2.3
       }
     ],
     "kenaikanTerbesar": [
       {
         "provinsi": "Kalimantan Barat",
-        "tambahanTitik": 38
+        "tambahanTitik": 39
       },
       {
         "provinsi": "Sulawesi Barat",
@@ -208,5 +208,5 @@
   },
   "provinsiModel": null,
   "provinsiSampai": "2026-12-25",
-  "generatedAt": "2026-12-26T17:44:07.385Z"
+  "generatedAt": "2026-12-26T21:52:26.438Z"
 }
