@@ -1,54 +1,54 @@
 {
-  "text": "Dalam 7 hari terakhir terdeteksi 880 titik panas di Indonesia, turun 58% dibanding 7 hari sebelumnya, 5 di antaranya berkepercayaan tinggi. Terbanyak di Kalimantan Timur (290), Sulawesi Tengah (150), Maluku Utara (98). Kenaikan terbesar terjadi di Kalimantan Barat (+39 titik).",
-  "model": null,
-  "ai": false,
+  "text": "Pada periode 21 Desember 2026 sampai 26 Desember 2026 (6 hari), terdeteksi total 741 titik panas di Indonesia dengan 5 titik memiliki tingkat kepercayaan tinggi. Jumlah titik panas tersebut turun 48% dibanding periode sebelumnya, namun naik 127% dibanding tahun lalu. Wilayah dengan jumlah titik panas terbanyak terdeteksi di Kalimantan Timur sebanyak 229 titik.",
+  "model": "gemini-3.6-flash",
+  "ai": true,
   "facts": {
-    "jumlahHari": 7,
-    "periode": "2026-12-20 s.d. 2026-12-26",
-    "totalTitik": 880,
+    "jumlahHari": 6,
+    "periode": "2026-12-21 s.d. 2026-12-26",
+    "totalTitik": 741,
     "kepercayaanTinggi": 5,
-    "perubahanPeriodeSebelumnyaPersen": -58,
-    "perubahanTahunLaluPersen": 129,
+    "perubahanPeriodeSebelumnyaPersen": -48,
+    "perubahanTahunLaluPersen": 127,
     "terbanyak": [
       {
         "provinsi": "Kalimantan Timur",
-        "titik": 290
+        "titik": 229
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "titik": 150
+        "titik": 124
       },
       {
         "provinsi": "Maluku Utara",
-        "titik": 98
+        "titik": 95
       }
     ],
     "terpadat": [
       {
         "provinsi": "Maluku Utara",
-        "per1000km2": 3.1
+        "per1000km2": 3
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "per1000km2": 2.4
+        "per1000km2": 2
       },
       {
         "provinsi": "Kalimantan Timur",
-        "per1000km2": 2.3
+        "per1000km2": 1.8
       }
     ],
     "kenaikanTerbesar": [
       {
         "provinsi": "Kalimantan Barat",
-        "tambahanTitik": 39
+        "tambahanTitik": 46
+      },
+      {
+        "provinsi": "Kalimantan Utara",
+        "tambahanTitik": 10
       },
       {
         "provinsi": "Sulawesi Barat",
         "tambahanTitik": 7
-      },
-      {
-        "provinsi": "Jambi",
-        "tambahanTitik": 4
       }
     ]
   },
@@ -208,5 +208,5 @@
   },
   "provinsiModel": null,
   "provinsiSampai": "2026-12-25",
-  "generatedAt": "2026-12-26T21:52:26.438Z"
+  "generatedAt": "2026-12-27T05:45:55.684Z"
 }
