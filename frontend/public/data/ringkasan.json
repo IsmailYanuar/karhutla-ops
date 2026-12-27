@@ -1,14 +1,14 @@
 {
-  "text": "Dalam 7 hari terakhir terdeteksi 779 titik panas di Indonesia, turun 55% dibanding 7 hari sebelumnya, 5 di antaranya berkepercayaan tinggi. Terbanyak di Kalimantan Timur (252), Sulawesi Tengah (131), Maluku Utara (95). Kenaikan terbesar terjadi di Kalimantan Barat (+45 titik).",
+  "text": "Dalam 7 hari terakhir terdeteksi 821 titik panas di Indonesia, turun 52% dibanding 7 hari sebelumnya, 5 di antaranya berkepercayaan tinggi. Terbanyak di Kalimantan Timur (252), Sulawesi Tengah (134), Maluku Utara (111). Kenaikan terbesar terjadi di Kalimantan Barat (+45 titik).",
   "model": null,
   "ai": false,
   "facts": {
     "jumlahHari": 7,
     "periode": "2026-12-21 s.d. 2026-12-27",
-    "totalTitik": 779,
+    "totalTitik": 821,
     "kepercayaanTinggi": 5,
-    "perubahanPeriodeSebelumnyaPersen": -55,
-    "perubahanTahunLaluPersen": 103,
+    "perubahanPeriodeSebelumnyaPersen": -52,
+    "perubahanTahunLaluPersen": 114,
     "terbanyak": [
       {
         "provinsi": "Kalimantan Timur",
@@ -16,21 +16,21 @@
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "titik": 131
+        "titik": 134
       },
       {
         "provinsi": "Maluku Utara",
-        "titik": 95
+        "titik": 111
       }
     ],
     "terpadat": [
       {
         "provinsi": "Maluku Utara",
-        "per1000km2": 3
+        "per1000km2": 3.5
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "per1000km2": 2.1
+        "per1000km2": 2.2
       },
       {
         "provinsi": "Kalimantan Timur",
@@ -208,5 +208,5 @@
   },
   "provinsiModel": null,
   "provinsiSampai": "2026-12-26",
-  "generatedAt": "2026-12-27T13:16:54.243Z"
+  "generatedAt": "2026-12-27T19:48:17.597Z"
 }
