@@ -1,36 +1,36 @@
 {
-  "text": "Sepanjang periode 23 Desember 2026 sampai 29 Desember 2026 (7 hari), terpantau sebanyak 743 titik panas di Indonesia dengan 3 titik pada tingkat kepercayaan tinggi. Jumlah titik panas tersebut tercatat turun 43% dibandingkan periode 7 hari sebelumnya. Wilayah dengan sebaran titik panas terbanyak berada di Kalimantan Timur (208 titik).",
-  "model": "gemini-3.8-flash",
-  "ai": true,
+  "text": "Dalam 6 hari terakhir terdeteksi 670 titik panas di Indonesia, turun 21% dibanding 6 hari sebelumnya, 2 di antaranya berkepercayaan tinggi. Terbanyak di Kalimantan Timur (200), Sulawesi Tengah (134), Maluku Utara (58). Kenaikan terbesar terjadi di Sulawesi Selatan (+31 titik).",
+  "model": null,
+  "ai": false,
   "facts": {
-    "jumlahHari": 7,
-    "periode": "2026-12-23 s.d. 2026-12-29",
-    "totalTitik": 743,
-    "kepercayaanTinggi": 3,
-    "perubahanPeriodeSebelumnyaPersen": -43,
-    "perubahanTahunLaluPersen": 140,
+    "jumlahHari": 6,
+    "periode": "2026-12-24 s.d. 2026-12-29",
+    "totalTitik": 670,
+    "kepercayaanTinggi": 2,
+    "perubahanPeriodeSebelumnyaPersen": -21,
+    "perubahanTahunLaluPersen": 161,
     "terbanyak": [
       {
         "provinsi": "Kalimantan Timur",
-        "titik": 208
+        "titik": 200
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "titik": 137
+        "titik": 134
       },
       {
         "provinsi": "Maluku Utara",
-        "titik": 79
+        "titik": 58
       }
     ],
     "terpadat": [
       {
-        "provinsi": "Maluku Utara",
-        "per1000km2": 2.5
-      },
-      {
         "provinsi": "Sulawesi Tengah",
         "per1000km2": 2.2
+      },
+      {
+        "provinsi": "Maluku Utara",
+        "per1000km2": 1.8
       },
       {
         "provinsi": "Kalimantan Timur",
@@ -39,16 +39,16 @@
     ],
     "kenaikanTerbesar": [
       {
-        "provinsi": "Kalimantan Barat",
-        "tambahanTitik": 35
+        "provinsi": "Sulawesi Selatan",
+        "tambahanTitik": 31
+      },
+      {
+        "provinsi": "Nusa Tenggara Timur",
+        "tambahanTitik": 11
       },
       {
         "provinsi": "Jawa Barat",
         "tambahanTitik": 9
-      },
-      {
-        "provinsi": "Sumatera Selatan",
-        "tambahanTitik": 8
       }
     ]
   },
@@ -208,5 +208,5 @@
   },
   "provinsiModel": null,
   "provinsiSampai": "2026-12-28",
-  "generatedAt": "2026-12-29T23:37:17.051Z"
+  "generatedAt": "2026-12-30T06:24:19.902Z"
 }
