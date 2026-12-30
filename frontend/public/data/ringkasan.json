@@ -1,26 +1,26 @@
 {
-  "text": "Pada periode 24 Desember 2026 sampai 30 Desember 2026 (7 hari), terdeteksi total 724 titik panas di Indonesia. Jumlah tersebut turun 35% dibanding periode sebelumnya, tetapi mengalami peningkatan dengan naik 160% dibanding tahun lalu. Wilayah dengan titik panas terbanyak tercatat di Kalimantan Timur (213 titik), Sulawesi Tengah (140 titik), dan Maluku Utara (58 titik).",
-  "model": "gemini-3.6-flash",
-  "ai": true,
+  "text": "Dalam 7 hari terakhir terdeteksi 769 titik panas di Indonesia, turun 30% dibanding 7 hari sebelumnya, 2 di antaranya berkepercayaan tinggi. Terbanyak di Kalimantan Timur (224), Sulawesi Tengah (141), Maluku Utara (66). Kenaikan terbesar terjadi di Nusa Tenggara Timur (+18 titik).",
+  "model": null,
+  "ai": false,
   "facts": {
     "jumlahHari": 7,
     "periode": "2026-12-24 s.d. 2026-12-30",
-    "totalTitik": 724,
+    "totalTitik": 769,
     "kepercayaanTinggi": 2,
-    "perubahanPeriodeSebelumnyaPersen": -35,
-    "perubahanTahunLaluPersen": 160,
+    "perubahanPeriodeSebelumnyaPersen": -30,
+    "perubahanTahunLaluPersen": 177,
     "terbanyak": [
       {
         "provinsi": "Kalimantan Timur",
-        "titik": 213
+        "titik": 224
       },
       {
         "provinsi": "Sulawesi Tengah",
-        "titik": 140
+        "titik": 141
       },
       {
         "provinsi": "Maluku Utara",
-        "titik": 58
+        "titik": 66
       }
     ],
     "terpadat": [
@@ -30,21 +30,21 @@
       },
       {
         "provinsi": "Maluku Utara",
-        "per1000km2": 1.8
+        "per1000km2": 2.1
       },
       {
         "provinsi": "Kalimantan Timur",
-        "per1000km2": 1.7
+        "per1000km2": 1.8
       }
     ],
     "kenaikanTerbesar": [
       {
-        "provinsi": "Sumatera Selatan",
-        "tambahanTitik": 17
+        "provinsi": "Nusa Tenggara Timur",
+        "tambahanTitik": 18
       },
       {
-        "provinsi": "Nusa Tenggara Timur",
-        "tambahanTitik": 16
+        "provinsi": "Sumatera Selatan",
+        "tambahanTitik": 17
       },
       {
         "provinsi": "Sulawesi Selatan",
@@ -208,5 +208,5 @@
   },
   "provinsiModel": null,
   "provinsiSampai": "2026-12-29",
-  "generatedAt": "2026-12-30T17:03:24.115Z"
+  "generatedAt": "2026-12-30T23:40:54.742Z"
 }
